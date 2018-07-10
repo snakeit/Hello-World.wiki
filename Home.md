@@ -1,2 +1,2 @@
 Welcome to the Hello-World wiki!
-Snake Test coding standard 
+Snake Test [Coding Standard](https://github.com/snakeit/Hello-World.wiki.git) 
